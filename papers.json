@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:00",
+  "generated_at": "2026-12-12T15:59",
   "source": "OpenAlex",
   "count": 5,
   "papers": [
@@ -8,11 +8,11 @@
       "rel": 74,
       "venue": "Journal of Qualitative Research in Tourism · 2026",
       "type": "new",
-      "zh": "从仪式传承到文化旅游：社区参与、文化认同与中国狮城灯彩艺术的转型（2007–2024）",
+      "zh": "从仪式传承到文化旅游：社区参与、文化认同与中国狮城灯彩艺术的转型（2007—2024）",
       "en": "From Ritual Heritage to Cultural Tourism: Community Participation, Cultural Identity, and the Transformation of Shicheng Lantern Art in China (2007–2024)",
       "authors": "Piyanard Ungkawanichakul ZhiZhao Zhong",
       "absEn": "The transformation of traditional cultural practices into tourism-related heritage experi-ences raises important questions concerning cultural identity, community participation, and the sustainable management of intangible cultural heritage. Therefore, the aim of this study is to explores the evolution of Shicheng Lantern Art in Jiangxi Province, China, be-tween 2007 and 2024, examining how traditional ritual practices have been transformed into cultural resources associated with tourism development, community engagement, and heritage preservation. Adopting a predominantly qualitative research approach, the study integrates field investigations across ten administrative regions of Shicheng Coun-ty, semi-structured interviews involving more than 40 interview encounters with crafts-men, villagers, tourists, government representatives, and museum practitioners, and sup-plementary evidence from 84 valid questionnaires. The findings indicate that Shicheng Lantern Art has undergone a significant transformation from family- and village-centred ritual practices towards more publicly accessible cultural activities involving museums, educational institutions, community festivals, and tourism attractions. The study further identifies opportunities and challenges associated with heritage tourism development, including the preservation of traditional craftsmanship, equitable community participa-tion, cultural commercialization, and the development of immersive visitor experiences. The study contributes to qualitative discussions of intangible cultural heritage tourism.",
-      "abstract": "传统文化习俗转变为与旅游相关的遗产体验，引发了有关文化认同、社区参与和非物质文化遗产可持续管理的重要问题。 因此，本研究的目的是探索2007年至2024年间中国江西省狮城灯彩艺术的演变，探讨传统仪式习俗如何转化为与旅游业发展、社区参与和文化遗产保护相关的文化资源。 本研究主要采用定性研究方法，整合了石城県十个行政区的实地调查、涉及40多场访谈的半结构化访谈（访谈对象包括工匠、村民、游客、政府代表和博物馆从业人员），以及来自84份有效问卷的补充证据。 研究结果表明，石城灯彩艺术已从以家庭和村庄为中心的仪式性实践，显著转型为更具公共性的文化活动，涉及博物馆、教育机构、社区节庆和旅游景点。 本研究进一步阐明了与遗产旅游发展相关的机遇和挑战，包括传统手工艺的保护、社区的公平参与、文化的商业化以及沉浸式游客体验的开发。本研究为非物质文化遗产旅游的定性讨论提供了参考。",
+      "abstract": "将传统文化习俗转化为与旅游相关的遗产体验，引发了有关文化认同、社区参与和非物质文化遗产可持续管理的重要问题。 因此，本研究的目的是探索2007年至2024年间中国江西省狮城灯彩艺术的演变，探讨传统仪式习俗如何转化为与旅游业发展、社区参与和文化遗产保护相关的文化资源。 本研究主要采用定性研究方法，整合了石城県十个行政区的实地调查、涉及40多场访谈的半结构化访谈（访谈对象包括工匠、村民、游客、政府代表和博物馆从业人员），以及来自84份有效问卷的补充证据。 研究结果表明，石城灯彩艺术已从以家庭和村庄为中心的仪式性实践，显著转向了更具公共性的文化活动，包括博物馆、教育机构、社区节日和旅游景点。 本研究进一步阐明了与遗产旅游发展相关的机遇和挑战，包括传统手工艺的保护、社区的公平参与、文化的商业化以及沉浸式游客体验的开发。本研究为非物质文化遗产旅游的定性讨论提供了有益的参考。",
       "why": "命中你的主题：居民参与、节事/事件、社区/文化遗产。",
       "tags": [
         "居民参与",
@@ -23,7 +23,7 @@
       "paras": [
         {
           "en": "The transformation of traditional cultural practices into tourism-related heritage experi-ences raises important questions concerning cultural identity, community participation, and the sustainable management of intangible cultural heritage.",
-          "zh": "传统文化习俗转变为与旅游相关的遗产体验，引发了有关文化认同、社区参与和非物质文化遗产可持续管理的重要问题。"
+          "zh": "将传统文化习俗转化为与旅游相关的遗产体验，引发了有关文化认同、社区参与和非物质文化遗产可持续管理的重要问题。"
         },
         {
           "en": "Therefore, the aim of this study is to explores the evolution of Shicheng Lantern Art in Jiangxi Province, China, be-tween 2007 and 2024, examining how traditional ritual practices have been transformed into cultural resources associated with tourism development, community engagement, and heritage preservation.",
@@ -35,11 +35,11 @@
         },
         {
           "en": "The findings indicate that Shicheng Lantern Art has undergone a significant transformation from family- and village-centred ritual practices towards more publicly accessible cultural activities involving museums, educational institutions, community festivals, and tourism attractions.",
-          "zh": "研究结果表明，石城灯彩艺术已从以家庭和村庄为中心的仪式性实践，显著转型为更具公共性的文化活动，涉及博物馆、教育机构、社区节庆和旅游景点。"
+          "zh": "研究结果表明，石城灯彩艺术已从以家庭和村庄为中心的仪式性实践，显著转向了更具公共性的文化活动，包括博物馆、教育机构、社区节日和旅游景点。"
         },
         {
           "en": "The study further identifies opportunities and challenges associated with heritage tourism development, including the preservation of traditional craftsmanship, equitable community participa-tion, cultural commercialization, and the development of immersive visitor experiences. The study contributes to qualitative discussions of intangible cultural heritage tourism.",
-          "zh": "本研究进一步阐明了与遗产旅游发展相关的机遇和挑战，包括传统手工艺的保护、社区的公平参与、文化的商业化以及沉浸式游客体验的开发。本研究为非物质文化遗产旅游的定性讨论提供了参考。"
+          "zh": "本研究进一步阐明了与遗产旅游发展相关的机遇和挑战，包括传统手工艺的保护、社区的公平参与、文化的商业化以及沉浸式游客体验的开发。本研究为非物质文化遗产旅游的定性讨论提供了有益的参考。"
         }
       ],
       "url": "https://doi.org/10.5281/zenodo.24793368"
@@ -53,7 +53,7 @@
       "en": "PERCEIVED CULTURAL PERFORMANCE AND BEHAVIORAL INTENTIONS IN GASTRONOMY FESTIVALS: A FUZZY-SET QUALITATIVE COMPARATIVE ANALYSIS OF LOCAL IDENTITY AND HERITAGE AWARENESS",
       "authors": "Oğuz Taşpınar, Emre MOUMİN, Yasin SOYLU et al.",
       "absEn": "The study aims to understand the concept of perceived cultural performance at gastronomy festivals, along with its coupling with local identity and cultural heritage to influence the behavioral intentions of visitors. For data collection purposes, a structured survey instrument was employed to obtain data from 544 domestic and foreign visitors who visited the two major gastronomy festivals, namely GastroANTEP in Gaziantep, Türkiye, and the Budapest Wine and Gourmet Festival in Hungary. In other words, the settings used here provide a cross-cultural foundation to examine the issue of gastronomic heritage in different kinds of festivals. Configurational design approach is used to avoid assuming a specific path towards the accomplishment of each outcome. Data have been analyzed using fuzzy-set Qualitative Comparative Analysis (fsQCA), which is an asymmetric approach for finding alternative combinations of conditions resulting in the same outcome. High behavioral intention and high perceived cultural performance are both considered to be focal outcomes of the configurational analysis. Six sufficient configurations have been found for behavioral intention; among them, the top three configurations show consistencies ranging from 0.962 to 0.969 and coverages ranging from 0.844 to 0.874, implying that there are alternative combinations of conditions that lead to high behavioral intention through the interplay of perceptions about cultural performance, local identity, and cultural heritage. Five configurations have been found in case of high perceived cultural performance, where the overall solution shows coverage value of 0.975 and consistency value of 0.905. Equifinality has thus been demonstrated, and none of the individual condition has been found to explain visitors' responses. The study adds to the literature in the domain of gastronomy and tourism by operationalizing the theory of cultural performance.",
-      "abstract": "本研究旨在了解美食节中感知文化表现的概念，以及其与地方认同和文化遗产的耦合如何影响游客的行为意向。 为了收集数据，我们采用了结构化调查工具，从544名参观过两大美食节的国内外游客那里收集了数据，这两个美食节分别是土耳其加济安泰普的GastroANTEP美食节和匈牙利的布达佩斯葡萄酒与美食节。换句话说，此处所用的背景为研究不同类型节日中的美食遗产问题提供了跨文化基础。 配置设计方法用于避免假设实现每个结果的具体路径。我们使用模糊集定性比较分析（fsQCA）对数据进行了分析，这是一种非对称方法，用于寻找导致相同结果的条件替代组合。高行为意向和高感知文化绩效都被认为是配置分析的重点结果。 我们找到了六种足以解释行为意向的配置；其中，前三种配置的一致性介于0.962至0.969之间，覆盖率介于0.844至0.874之间，这表明存在多种条件组合，通过文化表现、地方认同和文化遗产感知之间的相互作用，可以产生较高的行为意向。 在感知文化表现较高的情形下，发现了五种配置，其中整体解的覆盖值为0.975，一致性值为0.905。因此，等效性得到了证明，并且没有发现任何单个条件可以解释游客的反应。本研究通过将文化表演理论付诸实践，为美食与旅游领域的文献增添了新内容。",
+      "abstract": "本研究旨在了解美食节中感知文化表现的概念，以及其与地方认同和文化遗产的耦合如何影响游客的行为意向。 为了收集数据，我们采用了结构化调查工具，从544名参观过两大美食节的国内外游客那里收集了数据，这两个美食节分别是土耳其加济安泰普的GastroANTEP美食节和匈牙利的布达佩斯葡萄酒与美食节。换句话说，此处所用的背景为研究不同类型节日中的美食遗产问题提供了跨文化基础。 配置设计方法用于避免假设实现每个结果的具体路径。我们使用模糊集定性比较分析（fsQCA）对数据进行了分析，这是一种非对称方法，用于寻找导致相同结果的条件替代组合。高行为意向和高感知文化绩效都被认为是配置分析的重点结果。 我们找到了六种足以解释行为意向的配置；其中，前三种配置的一致性介于0.962至0.969之间，覆盖率介于0.844至0.874之间，这表明存在多种条件组合，通过文化表现、地方认同和文化遗产感知之间的相互作用，可以产生较高的行为意向。 在感知文化表现较高的情形下，发现了五种配置，其中整体解决方案的覆盖值为 0.975，一致性值为 0.905。因此，等效性得到了证明，并且没有发现任何单个条件可以解释游客的反应。本研究通过将文化表演理论付诸实践，为美食与旅游领域的文献做出了补充。",
       "why": "命中你的主题：节事/事件、社区/文化遗产。",
       "tags": [
         "节事/事件",
@@ -79,7 +79,7 @@
         },
         {
           "en": "Five configurations have been found in case of high perceived cultural performance, where the overall solution shows coverage value of 0.975 and consistency value of 0.905. Equifinality has thus been demonstrated, and none of the individual condition has been found to explain visitors' responses. The study adds to the literature in the domain of gastronomy and tourism by operationalizing the theory of cultural performance.",
-          "zh": "在感知文化表现较高的情形下，发现了五种配置，其中整体解的覆盖值为0.975，一致性值为0.905。因此，等效性得到了证明，并且没有发现任何单个条件可以解释游客的反应。本研究通过将文化表演理论付诸实践，为美食与旅游领域的文献增添了新内容。"
+          "zh": "在感知文化表现较高的情形下，发现了五种配置，其中整体解决方案的覆盖值为 0.975，一致性值为 0.905。因此，等效性得到了证明，并且没有发现任何单个条件可以解释游客的反应。本研究通过将文化表演理论付诸实践，为美食与旅游领域的文献做出了补充。"
         }
       ],
       "url": "https://doi.org/10.30892/gtg.68405-1886"
@@ -93,7 +93,7 @@
       "en": "Culture diluted, transmission ended? How festival simulacrisation threatens perceived cultural continuity and triggers a chain pathway to negotiated identity continuation",
       "authors": "Jingyi Li, Yingji Li",
       "absEn": "Festivals kept by Indigenous communities are changing through commercialisation: symbols detach from their setting, rituals are scripted for an audience, and cultural functions are repackaged as spectacle. We call this festival simulacrisation and treat it as a continuity threat arising inside the community, unlike the out-group threats that research on perceived collective continuity has mostly examined. Drawing on identity process theory, we propose that perceiving this change arouses discontinuity anxiety, which gives rise to compensatory transmission responsibility, a felt obligation to hand the culture on. That responsibility accompanies negotiated identity continuation, in which parents who see that the festival has changed still take their children to it and teach them its customs. We tested this with a survey of 328 resident parents of children under 18 around the Shilin Torch Festival in Yunnan, China, using partial least squares structural equation modelling. The direct paths from festival simulacrisation and from discontinuity anxiety to negotiated identity continuation were close to zero, whereas the path from compensatory transmission responsibility was strong (β = 0.72). Only the indirect effect through discontinuity anxiety and compensatory transmission responsibility in sequence had a confidence interval excluding zero (0.118, 95% CI [0.021, 0.230]), accounting for about 44% of the total indirect effect. The data are cross-sectional and from one case. The study extends perceived collective continuity research to a within-group threat and applies identity process theory to festival transmission.",
-      "abstract": "随着商业化的发展，土著社区举办的节日正在发生变化：符号脱离了其所处的环境，仪式被编排成供观众欣赏的表演，文化功能被重新包装成一场盛大的演出。我们将这种现象称为节日模拟化，并将其视为源自社区内部的连续性威胁，这与关于感知集体连续性的研究主要探讨的外群体威胁不同。 根据身份认同过程理论，我们认为，感知到这种变化会引发不连续性焦虑，进而产生补偿性传承责任，即一种将文化传承下去的义务感。这种责任伴随着协商后的身份延续，在这种情况下，看到节日已经发生变化的父母仍然会带孩子去参加节日，并教导他们节日习俗。 我们对中国云南石林火把节期间328名18岁以下儿童的常住家长进行了调查，并使用偏最小二乘结构方程模型对这一假设进行了检验。从节日拟象化和断裂焦虑到协商性身份延续的直接路径接近于零，而从补偿性传承责任到协商性身份延续的路径则很强（β = 0.72）。 只有通过断裂焦虑和补偿性传承责任依次产生的间接效应的置信区间不包含零（0.118，95% CI [0.021，0.230]），约占间接效应总量的44%。数据是横截面数据，且来自一个案例。本研究将感知到的集体连续性研究扩展到群体内部的威胁，并将身份过程理论应用于节日传承。",
+      "abstract": "随着商业化的发展，原住民社区举办的节日正在发生变化：符号脱离了其原本的背景，仪式被编排成面向观众的表演，文化功能被重新包装成一场盛大的演出。我们将这种现象称为节日模拟化，并将其视为源自社区内部的连续性威胁，这与关于感知集体连续性的研究主要探讨的外群体威胁不同。 根据身份认同过程理论，我们认为，感知到这种变化会引发不连续性焦虑，进而产生补偿性传承责任，即一种将文化传承下去的义务感。这种责任伴随着协商性身份延续，在这种情况下，看到节日已经发生变化的父母仍然会带孩子去参加节日，并教导他们节日习俗。 我们通过对中国云南石林火把节期间328名18岁以下儿童的常住父母进行调查，并使用偏最小二乘结构方程模型，对这一观点进行了检验。从节日拟象化和断裂焦虑到协商性身份延续的直接路径接近于零，而从补偿性传承责任到协商性身份延续的路径则很强（β = 0.72）。 只有通过断裂焦虑和补偿性传承责任依次产生的间接效应的置信区间不包含零（0.118，95% CI [0.021，0.230]），约占间接效应总量的44%。数据是横截面数据，且来自一个案例。本研究将感知到的集体连续性研究扩展到群体内部的威胁，并将身份过程理论应用于节日传承。",
       "why": "命中你的主题：节事/事件。",
       "tags": [
         "节事/事件"
@@ -102,15 +102,15 @@
       "paras": [
         {
           "en": "Festivals kept by Indigenous communities are changing through commercialisation: symbols detach from their setting, rituals are scripted for an audience, and cultural functions are repackaged as spectacle. We call this festival simulacrisation and treat it as a continuity threat arising inside the community, unlike the out-group threats that research on perceived collective continuity has mostly examined.",
-          "zh": "随着商业化的发展，土著社区举办的节日正在发生变化：符号脱离了其所处的环境，仪式被编排成供观众欣赏的表演，文化功能被重新包装成一场盛大的演出。我们将这种现象称为节日模拟化，并将其视为源自社区内部的连续性威胁，这与关于感知集体连续性的研究主要探讨的外群体威胁不同。"
+          "zh": "随着商业化的发展，原住民社区举办的节日正在发生变化：符号脱离了其原本的背景，仪式被编排成面向观众的表演，文化功能被重新包装成一场盛大的演出。我们将这种现象称为节日模拟化，并将其视为源自社区内部的连续性威胁，这与关于感知集体连续性的研究主要探讨的外群体威胁不同。"
         },
         {
           "en": "Drawing on identity process theory, we propose that perceiving this change arouses discontinuity anxiety, which gives rise to compensatory transmission responsibility, a felt obligation to hand the culture on. That responsibility accompanies negotiated identity continuation, in which parents who see that the festival has changed still take their children to it and teach them its customs.",
-          "zh": "根据身份认同过程理论，我们认为，感知到这种变化会引发不连续性焦虑，进而产生补偿性传承责任，即一种将文化传承下去的义务感。这种责任伴随着协商后的身份延续，在这种情况下，看到节日已经发生变化的父母仍然会带孩子去参加节日，并教导他们节日习俗。"
+          "zh": "根据身份认同过程理论，我们认为，感知到这种变化会引发不连续性焦虑，进而产生补偿性传承责任，即一种将文化传承下去的义务感。这种责任伴随着协商性身份延续，在这种情况下，看到节日已经发生变化的父母仍然会带孩子去参加节日，并教导他们节日习俗。"
         },
         {
           "en": "We tested this with a survey of 328 resident parents of children under 18 around the Shilin Torch Festival in Yunnan, China, using partial least squares structural equation modelling. The direct paths from festival simulacrisation and from discontinuity anxiety to negotiated identity continuation were close to zero, whereas the path from compensatory transmission responsibility was strong (β = 0.72).",
-          "zh": "我们对中国云南石林火把节期间328名18岁以下儿童的常住家长进行了调查，并使用偏最小二乘结构方程模型对这一假设进行了检验。从节日拟象化和断裂焦虑到协商性身份延续的直接路径接近于零，而从补偿性传承责任到协商性身份延续的路径则很强（β = 0.72）。"
+          "zh": "我们通过对中国云南石林火把节期间328名18岁以下儿童的常住父母进行调查，并使用偏最小二乘结构方程模型，对这一观点进行了检验。从节日拟象化和断裂焦虑到协商性身份延续的直接路径接近于零，而从补偿性传承责任到协商性身份延续的路径则很强（β = 0.72）。"
         },
         {
           "en": "Only the indirect effect through discontinuity anxiety and compensatory transmission responsibility in sequence had a confidence interval excluding zero (0.118, 95% CI [0.021, 0.230]), accounting for about 44% of the total indirect effect. The data are cross-sectional and from one case. The study extends perceived collective continuity research to a within-group threat and applies identity process theory to festival transmission.",
@@ -128,7 +128,7 @@
       "en": "Advancing noctourism via an integrative, action‑oriented framework",
       "authors": "James Houran, Beth M. Houran, Rachael Ironside",
       "absEn": "This rapid-type scoping review synthesizes empirical and conceptual research on noctourism—tourism and related service-hospitality experiences occurring between sunset and sunrise—to clarify its implications for destination marketing, experience design, and sustainable management. Drawing on literature spanning the nighttime economy, urban nightscapes, and darkness-dependent nature tourism, we examine how built environments (e.g., illuminated districts, night markets, paranormal tours) and natural settings (e.g., dark-sky tourism, aurora viewing, nocturnal wildlife encounters) create distinctive visitor value. Noctourism’s appeal is driven by four interrelated mechanisms: environmental affordances, liminality, sensory transformation, and perceived safety under controlled uncertainty. Integrating these elements, we propose the Nocturnal Affordance–Liminality–Affect (NALA) model, which specifies how nocturnal environments shape affective, cognitive, relational, and behavioral outcomes, including memorability, place attachment, and revisit intention. Managerial implications address destination positioning, lighting and soundscape strategy, and conservation-sensitive planning, with relevance extending beyond tourism to hospitality operations more broadly, including food and beverage, lodging, and event venues that stage after-dark experiences.",
-      "abstract": "本快速型范围综述综合了关于夜间旅游（即在日落至日出之间发生的旅游及相关服务与接待体验）的实证研究和概念研究，旨在阐明夜间旅游对目的地营销、体验设计和可持续管理的影响。 我们借鉴了涵盖夜间经济、城市夜景和依赖黑暗的自然旅游的文献，研究了建筑环境（例如，灯光照明的区域、夜市、超自然现象之旅）和自然环境（例如，暗夜旅游、观赏极光、夜间野生动物观赏）如何创造独特的游客价值。 夜间旅游的吸引力由四个相互关联的机制驱动：环境依附性、阈限性、感官转化以及在可控不确定性下的感知安全性。我们将这些要素整合起来，提出了夜间宜人性–阈限性–情感（NALA）模型，该模型阐明了夜间环境如何塑造情感、认知、关系和行为方面的结果，包括记忆度、场所依恋和重游意向。 管理层面的启示涉及目的地定位、照明和声景策略以及对保护工作有敏感认识的规划，其相关性不仅限于旅游业，还更广泛地延伸至酒店业运营，包括餐饮、住宿以及举办夜间体验的活动场所。",
+      "abstract": "本快速型范围综述综合了关于夜间旅游（即日落至日出之间发生的旅游及相关服务与接待体验）的实证研究和概念研究，旨在阐明夜间旅游对目的地营销、体验设计和可持续管理的影响。 我们借鉴了涵盖夜间经济、城市夜景和依赖黑暗的自然旅游的文献，研究了建筑环境（例如，灯光区、夜市、超自然现象之旅）和自然环境（例如，暗夜旅游、极光观赏、夜间野生动物观赏）如何创造独特的游客价值。 夜间旅游的吸引力由四个相互关联的机制驱动：环境依随性、阈限性、感官转化以及在可控不确定性下的感知安全性。我们将这些要素整合起来，提出了夜间依随性–阈限性–情感（NALA）模型，该模型阐明了夜间环境如何塑造情感、认知、关系和行为结果，包括记忆度、场所依恋和重游意向。 管理层面的影响涉及目的地定位、照明和声景策略以及对保护工作敏感的规划，其相关性不仅限于旅游业，还更广泛地延伸至酒店业运营，包括餐饮、住宿以及举办夜间体验的活动场所。",
       "why": "命中你的主题：情感互动品质、社区/文化遗产。",
       "tags": [
         "情感互动品质",
@@ -138,19 +138,19 @@
       "paras": [
         {
           "en": "This rapid-type scoping review synthesizes empirical and conceptual research on noctourism—tourism and related service-hospitality experiences occurring between sunset and sunrise—to clarify its implications for destination marketing, experience design, and sustainable management.",
-          "zh": "本快速型范围综述综合了关于夜间旅游（即在日落至日出之间发生的旅游及相关服务与接待体验）的实证研究和概念研究，旨在阐明夜间旅游对目的地营销、体验设计和可持续管理的影响。"
+          "zh": "本快速型范围综述综合了关于夜间旅游（即日落至日出之间发生的旅游及相关服务与接待体验）的实证研究和概念研究，旨在阐明夜间旅游对目的地营销、体验设计和可持续管理的影响。"
         },
         {
           "en": "Drawing on literature spanning the nighttime economy, urban nightscapes, and darkness-dependent nature tourism, we examine how built environments (e.g., illuminated districts, night markets, paranormal tours) and natural settings (e.g., dark-sky tourism, aurora viewing, nocturnal wildlife encounters) create distinctive visitor value.",
-          "zh": "我们借鉴了涵盖夜间经济、城市夜景和依赖黑暗的自然旅游的文献，研究了建筑环境（例如，灯光照明的区域、夜市、超自然现象之旅）和自然环境（例如，暗夜旅游、观赏极光、夜间野生动物观赏）如何创造独特的游客价值。"
+          "zh": "我们借鉴了涵盖夜间经济、城市夜景和依赖黑暗的自然旅游的文献，研究了建筑环境（例如，灯光区、夜市、超自然现象之旅）和自然环境（例如，暗夜旅游、极光观赏、夜间野生动物观赏）如何创造独特的游客价值。"
         },
         {
           "en": "Noctourism’s appeal is driven by four interrelated mechanisms: environmental affordances, liminality, sensory transformation, and perceived safety under controlled uncertainty. Integrating these elements, we propose the Nocturnal Affordance–Liminality–Affect (NALA) model, which specifies how nocturnal environments shape affective, cognitive, relational, and behavioral outcomes, including memorability, place attachment, and revisit intention.",
-          "zh": "夜间旅游的吸引力由四个相互关联的机制驱动：环境依附性、阈限性、感官转化以及在可控不确定性下的感知安全性。我们将这些要素整合起来，提出了夜间宜人性–阈限性–情感（NALA）模型，该模型阐明了夜间环境如何塑造情感、认知、关系和行为方面的结果，包括记忆度、场所依恋和重游意向。"
+          "zh": "夜间旅游的吸引力由四个相互关联的机制驱动：环境依随性、阈限性、感官转化以及在可控不确定性下的感知安全性。我们将这些要素整合起来，提出了夜间依随性–阈限性–情感（NALA）模型，该模型阐明了夜间环境如何塑造情感、认知、关系和行为结果，包括记忆度、场所依恋和重游意向。"
         },
         {
           "en": "Managerial implications address destination positioning, lighting and soundscape strategy, and conservation-sensitive planning, with relevance extending beyond tourism to hospitality operations more broadly, including food and beverage, lodging, and event venues that stage after-dark experiences.",
-          "zh": "管理层面的启示涉及目的地定位、照明和声景策略以及对保护工作有敏感认识的规划，其相关性不仅限于旅游业，还更广泛地延伸至酒店业运营，包括餐饮、住宿以及举办夜间体验的活动场所。"
+          "zh": "管理层面的影响涉及目的地定位、照明和声景策略以及对保护工作敏感的规划，其相关性不仅限于旅游业，还更广泛地延伸至酒店业运营，包括餐饮、住宿以及举办夜间体验的活动场所。"
         }
       ],
       "url": "https://doi.org/10.1177/19389655261503484"
@@ -160,11 +160,11 @@
       "rel": 56,
       "venue": "Administrative Sciences · 2026",
       "type": "new",
-      "zh": "故事讲述在将文化遗产转化为难忘体验方面的作用：“La Pălincie”，马拉穆列什案例研究",
+      "zh": "故事叙述在将文化遗产转化为难忘体验方面的作用：“La Pălincie”，马拉穆列什案例研究",
       "en": "Storytelling’s Role for Transforming Cultural Heritage into Memorable Experiences: Case Study of “La Pălincie”, Maramures",
       "authors": "Ian Cadar, Adina Letiţia Negruşa, Oana Ruxandra Bode",
       "absEn": "Grounded in the literature on experiential tourism, destination storytelling, and heritage interpretation, this study examines storytelling as a socio-cultural mechanism through which tourism experiences contribute to cultural preservation and identity construction, and explores how such narrative practices are embedded within, and perceived through, the hospitality experience. Focusing on the hospitality industry in Transylvania (Romania), this study examines narrative practices at La Pălincie, a restaurant in Maramureș county affiliated with the Zetea family distillery, to illustrate how storytelling transforms tourism from a transactional service into an immersive, culturally rooted experience. Using qualitative methods—including interviews and analyses of guests’ feedback—this research suggests that embedding local stories into guest interactions is intended to enhance emotional involvement, satisfaction, and loyalty, although the reviews support this only in part: the stories are selectively curated and their delivery depends on reliable service. The findings tentatively suggest that storytelling may support sustainable tourism by promoting ethical, experience-based travel and empowering communities to preserve their heritage. This aligns with global initiatives like UNESCO’s efforts to protect intangible cultural heritage. This article calls for embedding storytelling in tourism strategies to foster resilient, vibrant destinations rooted in shared narratives and cultural continuity.",
-      "abstract": "本研究以体验旅游、目的地故事讲述和遗产诠释方面的文献为基础，将故事讲述视为一种社会文化机制，通过这种机制，旅游体验有助于文化传承和身份建构，并探讨此类叙事实践如何嵌入到酒店接待体验中，以及如何通过酒店接待体验来感知此类叙事实践。 本研究聚焦于特兰西瓦尼亚（罗马尼亚）的酒店业，以马拉穆列什县一家隶属于Zetea家族酿酒厂的餐厅La Pălincie为例，探讨其叙事实践，以阐明讲故事如何将旅游业从一种交易性服务转变为一种沉浸式、植根于文化的体验。 本研究使用定性方法（包括访谈和对房客反馈的分析），表明将本土故事融入与房客的互动旨在增强情感投入、满意度和忠诚度，尽管评价仅部分支持这一点：故事经过有选择地精心策划，其传达效果取决于可靠的服务。 研究结果初步表明，故事讲述可以通过倡导有道德的体验式旅游，并赋能社区保护其文化遗产，从而为可持续旅游提供支持。这与联合国教科文组织保护非物质文化遗产等全球性举措相一致。本文呼吁将故事讲述融入旅游战略，以培养植根于共同叙事和文化传承的韧性、充满活力的旅游目的地。",
+      "abstract": "本研究以体验旅游、目的地故事讲述和遗产诠释方面的文献为基础，将故事讲述视为一种社会文化机制，通过这种机制，旅游体验有助于文化保护和身份建构，并探讨此类叙事实践如何嵌入到酒店服务体验中，以及如何通过酒店服务体验来感知此类叙事实践。 本研究聚焦于特兰西瓦尼亚（罗马尼亚）的酒店业，以马拉穆列什县一家隶属于Zetea家族酿酒厂的餐厅La Pălincie为个案，探讨其叙事实践，旨在阐明叙事如何将旅游业从一种交易性服务转变为一种沉浸式、植根于文化的体验。 本研究采用定性方法（包括访谈和对房客反馈的分析），表明将本土故事融入与房客的互动旨在增强情感投入、满意度和忠诚度，尽管评价仅部分支持这一点：故事经过有选择地策划，其传达效果取决于可靠的服务。 研究结果初步表明，故事叙述可以通过倡导有道德的体验式旅游，并赋能社区保护其文化遗产，从而为可持续旅游提供支持。这与联合国教科文组织保护非物质文化遗产等全球性举措相一致。本文呼吁将故事讲述融入旅游战略，以培养植根于共同叙事和文化传承的韧性、活力旅游目的地。",
       "why": "命中你的主题：社区/文化遗产。",
       "tags": [
         "社区/文化遗产"
@@ -173,19 +173,19 @@
       "paras": [
         {
           "en": "Grounded in the literature on experiential tourism, destination storytelling, and heritage interpretation, this study examines storytelling as a socio-cultural mechanism through which tourism experiences contribute to cultural preservation and identity construction, and explores how such narrative practices are embedded within, and perceived through, the hospitality experience.",
-          "zh": "本研究以体验旅游、目的地故事讲述和遗产诠释方面的文献为基础，将故事讲述视为一种社会文化机制，通过这种机制，旅游体验有助于文化传承和身份建构，并探讨此类叙事实践如何嵌入到酒店接待体验中，以及如何通过酒店接待体验来感知此类叙事实践。"
+          "zh": "本研究以体验旅游、目的地故事讲述和遗产诠释方面的文献为基础，将故事讲述视为一种社会文化机制，通过这种机制，旅游体验有助于文化保护和身份建构，并探讨此类叙事实践如何嵌入到酒店服务体验中，以及如何通过酒店服务体验来感知此类叙事实践。"
         },
         {
           "en": "Focusing on the hospitality industry in Transylvania (Romania), this study examines narrative practices at La Pălincie, a restaurant in Maramureș county affiliated with the Zetea family distillery, to illustrate how storytelling transforms tourism from a transactional service into an immersive, culturally rooted experience.",
-          "zh": "本研究聚焦于特兰西瓦尼亚（罗马尼亚）的酒店业，以马拉穆列什县一家隶属于Zetea家族酿酒厂的餐厅La Pălincie为例，探讨其叙事实践，以阐明讲故事如何将旅游业从一种交易性服务转变为一种沉浸式、植根于文化的体验。"
+          "zh": "本研究聚焦于特兰西瓦尼亚（罗马尼亚）的酒店业，以马拉穆列什县一家隶属于Zetea家族酿酒厂的餐厅La Pălincie为个案，探讨其叙事实践，旨在阐明叙事如何将旅游业从一种交易性服务转变为一种沉浸式、植根于文化的体验。"
         },
         {
           "en": "Using qualitative methods—including interviews and analyses of guests’ feedback—this research suggests that embedding local stories into guest interactions is intended to enhance emotional involvement, satisfaction, and loyalty, although the reviews support this only in part: the stories are selectively curated and their delivery depends on reliable service.",
-          "zh": "本研究使用定性方法（包括访谈和对房客反馈的分析），表明将本土故事融入与房客的互动旨在增强情感投入、满意度和忠诚度，尽管评价仅部分支持这一点：故事经过有选择地精心策划，其传达效果取决于可靠的服务。"
+          "zh": "本研究采用定性方法（包括访谈和对房客反馈的分析），表明将本土故事融入与房客的互动旨在增强情感投入、满意度和忠诚度，尽管评价仅部分支持这一点：故事经过有选择地策划，其传达效果取决于可靠的服务。"
         },
         {
           "en": "The findings tentatively suggest that storytelling may support sustainable tourism by promoting ethical, experience-based travel and empowering communities to preserve their heritage. This aligns with global initiatives like UNESCO’s efforts to protect intangible cultural heritage. This article calls for embedding storytelling in tourism strategies to foster resilient, vibrant destinations rooted in shared narratives and cultural continuity.",
-          "zh": "研究结果初步表明，故事讲述可以通过倡导有道德的体验式旅游，并赋能社区保护其文化遗产，从而为可持续旅游提供支持。这与联合国教科文组织保护非物质文化遗产等全球性举措相一致。本文呼吁将故事讲述融入旅游战略，以培养植根于共同叙事和文化传承的韧性、充满活力的旅游目的地。"
+          "zh": "研究结果初步表明，故事叙述可以通过倡导有道德的体验式旅游，并赋能社区保护其文化遗产，从而为可持续旅游提供支持。这与联合国教科文组织保护非物质文化遗产等全球性举措相一致。本文呼吁将故事讲述融入旅游战略，以培养植根于共同叙事和文化传承的韧性、活力旅游目的地。"
         }
       ],
       "url": "https://doi.org/10.3390/admsci16120617"
